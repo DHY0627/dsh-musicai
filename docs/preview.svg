@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="MusicAI piano roll panel">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141420"/>
+      <stop offset="1" stop-color="#0F0F18"/>
+    </linearGradient>
+    <linearGradient id="note" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B7BFF"/>
+      <stop offset="1" stop-color="#4E8DFF"/>
+    </linearGradient>
+    <linearGradient id="noteAlt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5FD0C4"/>
+      <stop offset="1" stop-color="#4E8DFF"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B7BFF"/>
+      <stop offset="1" stop-color="#4E8DFF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="300" fill="url(#bg)"/>
+  <rect x="16" y="16" width="608" height="268" rx="14" fill="#181826" stroke="#2A2A3C"/>
+
+  <!-- toolbar -->
+  <circle cx="46" cy="42" r="13" fill="url(#brand)"/>
+  <path d="M43 36.5 L52 42 L43 47.5 Z" fill="#FFFFFF"/>
+  <rect x="68" y="34" width="16" height="16" rx="4" fill="#262638" stroke="#3A3A50"/>
+  <rect x="95" y="34" width="52" height="16" rx="8" fill="#232334"/>
+  <rect x="102" y="39" width="4" height="6" rx="1" fill="#7C7CF0"/>
+  <rect x="110" y="39" width="30" height="6" rx="3" fill="#3C3C58"/>
+  <rect x="155" y="34" width="34" height="16" rx="8" fill="#232334" stroke="#3A3A50"/>
+  <rect x="169" y="34" width="6" height="16" fill="#4E8DFF"/>
+  <rect x="197" y="34" width="34" height="16" rx="8" fill="#232334" stroke="#3A3A50"/>
+  <rect x="408" y="34" width="60" height="16" rx="8" fill="#232334"/>
+  <rect x="414" y="39" width="30" height="6" rx="3" fill="#39C08A"/>
+  <rect x="482" y="34" width="92" height="16" rx="8" fill="#232334" stroke="#3A3A50"/>
+  <rect x="490" y="39" width="22" height="6" rx="3" fill="#3C3C58"/>
+  <rect x="520" y="39" width="22" height="6" rx="3" fill="#3C3C58"/>
+  <rect x="550" y="39" width="14" height="6" rx="3" fill="#7C7CF0"/>
+
+  <!-- piano keys -->
+  <g>
+    <rect x="32" y="70" width="66" height="168" rx="4" fill="#E7E7F1"/>
+    <g fill="#E7E7F1" stroke="#C9C9DA" stroke-width="1">
+      <rect x="32.5" y="70.5" width="65" height="13.4"/>
+      <rect x="32.5" y="84.5" width="65" height="13.4"/>
+      <rect x="32.5" y="98.5" width="65" height="13.4"/>
+      <rect x="32.5" y="112.5" width="65" height="13.4"/>
+      <rect x="32.5" y="126.5" width="65" height="13.4"/>
+      <rect x="32.5" y="140.5" width="65" height="13.4"/>
+      <rect x="32.5" y="154.5" width="65" height="13.4"/>
+      <rect x="32.5" y="168.5" width="65" height="13.4"/>
+      <rect x="32.5" y="182.5" width="65" height="13.4"/>
+      <rect x="32.5" y="196.5" width="65" height="13.4"/>
+      <rect x="32.5" y="210.5" width="65" height="13.4"/>
+      <rect x="32.5" y="224.5" width="65" height="13.4"/>
+    </g>
+    <g fill="#20202E">
+      <rect x="32" y="76" width="42" height="9" rx="2"/>
+      <rect x="32" y="90" width="42" height="9" rx="2"/>
+      <rect x="32" y="118" width="42" height="9" rx="2"/>
+      <rect x="32" y="132" width="42" height="9" rx="2"/>
+      <rect x="32" y="146" width="42" height="9" rx="2"/>
+      <rect x="32" y="174" width="42" height="9" rx="2"/>
+      <rect x="32" y="188" width="42" height="9" rx="2"/>
+      <rect x="32" y="216" width="42" height="9" rx="2"/>
+      <rect x="32" y="230" width="42" height="9" rx="2"/>
+    </g>
+  </g>
+
+  <!-- lane grid -->
+  <g stroke="#25253A" stroke-width="1">
+    <path d="M98 70 H608"/>
+    <path d="M98 84 H608"/>
+    <path d="M98 98 H608"/>
+    <path d="M98 112 H608"/>
+    <path d="M98 126 H608"/>
+    <path d="M98 140 H608"/>
+    <path d="M98 154 H608"/>
+    <path d="M98 168 H608"/>
+    <path d="M98 182 H608"/>
+    <path d="M98 196 H608"/>
+    <path d="M98 210 H608"/>
+    <path d="M98 224 H608"/>
+    <path d="M98 238 H608"/>
+  </g>
+  <g stroke="#31314A" stroke-width="1.5">
+    <path d="M98 70 V238"/>
+    <path d="M226 70 V238"/>
+    <path d="M354 70 V238"/>
+    <path d="M482 70 V238"/>
+    <path d="M608 70 V238"/>
+  </g>
+
+  <!-- notes -->
+  <g>
+    <rect x="100" y="86" width="110" height="10" rx="3" fill="url(#note)"/>
+    <rect x="214" y="100" width="62" height="10" rx="3" fill="url(#note)"/>
+    <rect x="282" y="86" width="36" height="10" rx="3" fill="url(#note)"/>
+    <rect x="322" y="114" width="90" height="10" rx="3" fill="url(#noteAlt)"/>
+    <rect x="416" y="86" width="54" height="10" rx="3" fill="url(#note)"/>
+    <rect x="474" y="100" width="120" height="10" rx="3" fill="url(#note)"/>
+    <rect x="100" y="156" width="70" height="10" rx="3" fill="url(#noteAlt)"/>
+    <rect x="176" y="170" width="44" height="10" rx="3" fill="url(#noteAlt)"/>
+    <rect x="226" y="156" width="96" height="10" rx="3" fill="url(#noteAlt)"/>
+    <rect x="328" y="184" width="60" height="10" rx="3" fill="url(#noteAlt)"/>
+    <rect x="394" y="170" width="130" height="10" rx="3" fill="url(#noteAlt)"/>
+    <rect x="530" y="184" width="70" height="10" rx="3" fill="url(#noteAlt)"/>
+  </g>
+
+  <!-- playhead -->
+  <rect x="337" y="70" width="2" height="168" fill="#B7A6FF"/>
+  <circle cx="338" cy="70" r="4" fill="#B7A6FF"/>
+
+  <!-- track chips -->
+  <rect x="32" y="248" width="78" height="18" rx="9" fill="url(#brand)"/>
+  <rect x="42" y="254" width="30" height="6" rx="3" fill="#EDEAFF"/>
+  <rect x="118" y="248" width="78" height="18" rx="9" fill="#23233A" stroke="#35354C"/>
+  <rect x="128" y="254" width="34" height="6" rx="3" fill="#5FD0C4"/>
+  <rect x="204" y="248" width="66" height="18" rx="9" fill="#23233A" stroke="#35354C"/>
+  <rect x="214" y="254" width="26" height="6" rx="3" fill="#8B7BFF"/>
+  <g>
+    <rect x="286" y="248" width="150" height="18" rx="9" fill="#23233A" stroke="#35354C"/>
+    <rect x="296" y="254" width="40" height="6" rx="3" fill="#3C3C58"/>
+    <rect x="342" y="254" width="52" height="6" rx="3" fill="#3C3C58"/>
+  </g>
+  <circle cx="592" cy="40" r="7" fill="#8B7BFF" opacity="0.25"/>
+  <path d="M592 28 L594.2 35.8 L602 38 L594.2 40.2 L592 48 L589.8 40.2 L582 38 L589.8 35.8 Z" fill="#B4A6FF"/>
+</svg>

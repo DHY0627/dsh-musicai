@@ -1,0 +1,11 @@
+node_modules/
+.pnpm-store/
+*.log
+.DS_Store
+Thumbs.db
+.out/
+
+# 导出的音频不进仓库；插件自带的采样库保留
+*.mp3
+*.wav
+!assets/samples/**

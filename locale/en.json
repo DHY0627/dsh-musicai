@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MusicAI editor",
+    "description": "A music editor in the right sidebar. With no file open it offers to create or open a .musicai file; once open you get piano keys on the left and a note-block piano roll on the right. Piano, strings, organ, guitar, bass, flute, brass, xylophone and harp use real instrument samples; synth lead and synth pad are electronic. Add instrument tracks, import audio as a track, change BPM and time signature, and audition by dragging the playhead. Notes support marquee selection, copy/paste and undo. The whole piece can be exported to MP3 (transcoded with ffmpeg, downloaded automatically when missing). You and the AI edit the same file and the panel reloads it automatically.",
+    "detail": "docs/DETAIL.md"
+  }
+}

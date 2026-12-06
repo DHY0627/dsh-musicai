@@ -1,0 +1,6 @@
+# dsh-musicai: a feature bundle.
+# The Host half is an empty shell; the panel lives in client.js, which the
+# bundle's dsh.client manifest loads in the browser.
+- insert:
+    - id: dsh-musicai
+      name: dsh-musicai

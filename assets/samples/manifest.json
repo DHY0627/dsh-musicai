@@ -1,0 +1,436 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-06T12:56:53.917Z",
+  "instruments": {
+    "piano": {
+      "loop": false,
+      "gain": 0.9,
+      "samples": [
+        {
+          "midi": 21,
+          "file": "piano/21.wav"
+        },
+        {
+          "midi": 24,
+          "file": "piano/24.wav"
+        },
+        {
+          "midi": 27,
+          "file": "piano/27.wav"
+        },
+        {
+          "midi": 30,
+          "file": "piano/30.wav"
+        },
+        {
+          "midi": 33,
+          "file": "piano/33.wav"
+        },
+        {
+          "midi": 36,
+          "file": "piano/36.wav"
+        },
+        {
+          "midi": 39,
+          "file": "piano/39.wav"
+        },
+        {
+          "midi": 42,
+          "file": "piano/42.wav"
+        },
+        {
+          "midi": 45,
+          "file": "piano/45.wav"
+        },
+        {
+          "midi": 48,
+          "file": "piano/48.wav"
+        },
+        {
+          "midi": 51,
+          "file": "piano/51.wav"
+        },
+        {
+          "midi": 54,
+          "file": "piano/54.wav"
+        },
+        {
+          "midi": 57,
+          "file": "piano/57.wav"
+        },
+        {
+          "midi": 60,
+          "file": "piano/60.wav"
+        },
+        {
+          "midi": 63,
+          "file": "piano/63.wav"
+        },
+        {
+          "midi": 66,
+          "file": "piano/66.wav"
+        },
+        {
+          "midi": 69,
+          "file": "piano/69.wav"
+        },
+        {
+          "midi": 72,
+          "file": "piano/72.wav"
+        },
+        {
+          "midi": 75,
+          "file": "piano/75.wav"
+        },
+        {
+          "midi": 78,
+          "file": "piano/78.wav"
+        },
+        {
+          "midi": 81,
+          "file": "piano/81.wav"
+        },
+        {
+          "midi": 84,
+          "file": "piano/84.wav"
+        },
+        {
+          "midi": 87,
+          "file": "piano/87.wav"
+        },
+        {
+          "midi": 90,
+          "file": "piano/90.wav"
+        },
+        {
+          "midi": 93,
+          "file": "piano/93.wav"
+        },
+        {
+          "midi": 96,
+          "file": "piano/96.wav"
+        },
+        {
+          "midi": 99,
+          "file": "piano/99.wav"
+        },
+        {
+          "midi": 102,
+          "file": "piano/102.wav"
+        },
+        {
+          "midi": 105,
+          "file": "piano/105.wav"
+        },
+        {
+          "midi": 108,
+          "file": "piano/108.wav"
+        }
+      ]
+    },
+    "organ": {
+      "loop": true,
+      "gain": 0.6,
+      "samples": [
+        {
+          "midi": 48,
+          "file": "organ/48.mp3"
+        },
+        {
+          "midi": 51,
+          "file": "organ/51.mp3"
+        },
+        {
+          "midi": 54,
+          "file": "organ/54.mp3"
+        },
+        {
+          "midi": 57,
+          "file": "organ/57.mp3"
+        },
+        {
+          "midi": 60,
+          "file": "organ/60.mp3"
+        },
+        {
+          "midi": 63,
+          "file": "organ/63.mp3"
+        },
+        {
+          "midi": 66,
+          "file": "organ/66.mp3"
+        },
+        {
+          "midi": 69,
+          "file": "organ/69.mp3"
+        }
+      ]
+    },
+    "violin": {
+      "loop": true,
+      "gain": 0.55,
+      "samples": [
+        {
+          "midi": 64,
+          "file": "violin/64.mp3"
+        },
+        {
+          "midi": 67,
+          "file": "violin/67.mp3"
+        },
+        {
+          "midi": 69,
+          "file": "violin/69.mp3"
+        },
+        {
+          "midi": 72,
+          "file": "violin/72.mp3"
+        },
+        {
+          "midi": 76,
+          "file": "violin/76.mp3"
+        },
+        {
+          "midi": 79,
+          "file": "violin/79.mp3"
+        },
+        {
+          "midi": 81,
+          "file": "violin/81.mp3"
+        },
+        {
+          "midi": 84,
+          "file": "violin/84.mp3"
+        },
+        {
+          "midi": 91,
+          "file": "violin/91.mp3"
+        },
+        {
+          "midi": 96,
+          "file": "violin/96.mp3"
+        }
+      ]
+    },
+    "guitar-acoustic": {
+      "loop": false,
+      "gain": 0.7,
+      "samples": [
+        {
+          "midi": 40,
+          "file": "guitar-acoustic/40.mp3"
+        },
+        {
+          "midi": 43,
+          "file": "guitar-acoustic/43.mp3"
+        },
+        {
+          "midi": 45,
+          "file": "guitar-acoustic/45.mp3"
+        },
+        {
+          "midi": 47,
+          "file": "guitar-acoustic/47.mp3"
+        },
+        {
+          "midi": 50,
+          "file": "guitar-acoustic/50.mp3"
+        },
+        {
+          "midi": 52,
+          "file": "guitar-acoustic/52.mp3"
+        },
+        {
+          "midi": 55,
+          "file": "guitar-acoustic/55.mp3"
+        },
+        {
+          "midi": 59,
+          "file": "guitar-acoustic/59.mp3"
+        }
+      ]
+    },
+    "bass-electric": {
+      "loop": false,
+      "gain": 0.8,
+      "samples": [
+        {
+          "midi": 28,
+          "file": "bass-electric/28.mp3"
+        },
+        {
+          "midi": 31,
+          "file": "bass-electric/31.mp3"
+        },
+        {
+          "midi": 34,
+          "file": "bass-electric/34.mp3"
+        },
+        {
+          "midi": 37,
+          "file": "bass-electric/37.mp3"
+        },
+        {
+          "midi": 40,
+          "file": "bass-electric/40.mp3"
+        },
+        {
+          "midi": 43,
+          "file": "bass-electric/43.mp3"
+        },
+        {
+          "midi": 46,
+          "file": "bass-electric/46.mp3"
+        },
+        {
+          "midi": 49,
+          "file": "bass-electric/49.mp3"
+        }
+      ]
+    },
+    "flute": {
+      "loop": true,
+      "gain": 0.6,
+      "samples": [
+        {
+          "midi": 60,
+          "file": "flute/60.mp3"
+        },
+        {
+          "midi": 64,
+          "file": "flute/64.mp3"
+        },
+        {
+          "midi": 69,
+          "file": "flute/69.mp3"
+        },
+        {
+          "midi": 72,
+          "file": "flute/72.mp3"
+        },
+        {
+          "midi": 76,
+          "file": "flute/76.mp3"
+        },
+        {
+          "midi": 81,
+          "file": "flute/81.mp3"
+        },
+        {
+          "midi": 84,
+          "file": "flute/84.mp3"
+        },
+        {
+          "midi": 88,
+          "file": "flute/88.mp3"
+        }
+      ]
+    },
+    "trumpet": {
+      "loop": true,
+      "gain": 0.55,
+      "samples": [
+        {
+          "midi": 60,
+          "file": "trumpet/60.mp3"
+        },
+        {
+          "midi": 63,
+          "file": "trumpet/63.mp3"
+        },
+        {
+          "midi": 67,
+          "file": "trumpet/67.mp3"
+        },
+        {
+          "midi": 70,
+          "file": "trumpet/70.mp3"
+        },
+        {
+          "midi": 74,
+          "file": "trumpet/74.mp3"
+        },
+        {
+          "midi": 77,
+          "file": "trumpet/77.mp3"
+        },
+        {
+          "midi": 81,
+          "file": "trumpet/81.mp3"
+        },
+        {
+          "midi": 84,
+          "file": "trumpet/84.mp3"
+        }
+      ]
+    },
+    "xylophone": {
+      "loop": false,
+      "gain": 0.5,
+      "samples": [
+        {
+          "midi": 67,
+          "file": "xylophone/67.mp3"
+        },
+        {
+          "midi": 72,
+          "file": "xylophone/72.mp3"
+        },
+        {
+          "midi": 79,
+          "file": "xylophone/79.mp3"
+        },
+        {
+          "midi": 84,
+          "file": "xylophone/84.mp3"
+        },
+        {
+          "midi": 91,
+          "file": "xylophone/91.mp3"
+        },
+        {
+          "midi": 96,
+          "file": "xylophone/96.mp3"
+        }
+      ]
+    },
+    "harp": {
+      "loop": false,
+      "gain": 0.6,
+      "samples": [
+        {
+          "midi": 55,
+          "file": "harp/55.mp3"
+        },
+        {
+          "midi": 59,
+          "file": "harp/59.mp3"
+        },
+        {
+          "midi": 62,
+          "file": "harp/62.mp3"
+        },
+        {
+          "midi": 65,
+          "file": "harp/65.mp3"
+        },
+        {
+          "midi": 69,
+          "file": "harp/69.mp3"
+        },
+        {
+          "midi": 72,
+          "file": "harp/72.mp3"
+        },
+        {
+          "midi": 76,
+          "file": "harp/76.mp3"
+        },
+        {
+          "midi": 79,
+          "file": "harp/79.mp3"
+        }
+      ]
+    }
+  }
+}

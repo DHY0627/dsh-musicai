@@ -1,0 +1,38 @@
+{
+  "name": "dsh-musicai",
+  "version": "0.7.0",
+  "private": true,
+  "description": "MusicAI: a right-sidebar piano-roll editor for .musicai score files in DeepSeek Harness. Sampled instruments, audio tracks, playback, AI-editable scores and MP3 export through ffmpeg.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "score.js",
+    "ffmpeg.js",
+    "cordis.patch.yml",
+    "assets/samples",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
